@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomNav"
+    android:layout_width="match_parent"
+    android:layout_height="76dp"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@color/lk_background"
+    android:elevation="10dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+
+    <TextView
+        android:id="@+id/navHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="⌂&#10;Home"
+        android:gravity="center"
+        android:textColor="@color/lk_primary_dark"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/navStudyBoard"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="□&#10;Study Board"
+        android:gravity="center"
+        android:textColor="@color/lk_text_grey"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/navFocus"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="◉&#10;Focus"
+        android:gravity="center"
+        android:textColor="@color/lk_text_grey"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/navProgress"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="▥&#10;Progress"
+        android:gravity="center"
+        android:textColor="@color/lk_text_grey"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/navRewards"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="♙&#10;Profile"
+        android:gravity="center"
+        android:textColor="@color/lk_text_grey"
+        android:textSize="12sp" />
+
+</LinearLayout>

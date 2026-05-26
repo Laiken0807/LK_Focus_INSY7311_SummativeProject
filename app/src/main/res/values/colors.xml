@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="lk_primary">#22DDE8</color>
+    <color name="lk_primary_dark">#11B8C4</color>
+    <color name="lk_background">#FFFFFF</color>
+    <color name="lk_surface">#F8F9FB</color>
+    <color name="lk_card">#FFFFFF</color>
+    <color name="lk_text_dark">#111827</color>
+    <color name="lk_text_grey">#6B7280</color>
+    <color name="lk_light_blue">#E7FBFD</color>
+    <color name="lk_border">#E5E7EB</color>
+    <color name="lk_success">#22C55E</color>
+</resources>
